@@ -873,7 +873,7 @@
 [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)|一份整理可部署到个人服务器实用工具的集合，涵盖自动化、备份、博客平台、文档管理等多类别应用，所收集的分类超级齐全。
 [iptv-sources](https://github.com/HerbertHe/iptv-sources)|一份自动更新的IPTV直播源项目，每两小时更新一次，包含超过1万+数量的IPTV列表，支持通过GitHub Pages或Docker自行部署使用。
 [cs-video-courses](https://github.com/Developer-Y/cs-video-courses)|一份精选的计算机科学学习资源列表，涵盖计算机科学导论、数据结构和算法、人工智能等多领域视频课程，包含知名大学公开课程及各类专业内容。
-[awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare)|一份基于 Cloudflare 的资源集合，涵盖开源工具如圖床、邮箱、博客、网站分析、加速等，还提供学习指南及博客等其他相关资源。
+[awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare)|一份基于 Cloudflare 的资源集合，涵盖开源工具如图床、邮箱、博客、网站分析、加速等，还提供学习指南及博客等其他相关资源。
 [TheAlgorithms](https://github.com/TheAlgorithms)|一个 GitHub 上的开源算法库，收录多种主流编程语言的算法实现代码，包含二分查找、快速排序、斐波那契数列等众多热门算法。
 [Awesome-Chinese-LLM](https://github.com/HqWu-HITCS/Awesome-Chinese-LLM)|一份精心收集和梳理中文LLM相关资源的开源集合，包含医疗、法律等多个垂直领域的开源微调中文模型，涵盖底层模型、数据集、微调框架、推理部署框架、评测方法和相关教程。
 [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules)|一份收集整理增强 Cursor 文件的列表，通过 .cursorrules 文件提升 Cursor 效率和准确度，包含不同编程语言和技术框架，提供详细使用教程。
